@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body {
+  width: 300px;
+  margin: 0;
+  color: #202124;
+  background: #fff;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+main { padding: 18px; }
+h1 { margin: 0 0 6px; font-size: 17px; }
+.site { overflow-wrap: anywhere; margin: 0 0 16px; color: #5f6368; }
+.setting { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+input { width: 18px; height: 18px; accent-color: #1769aa; }
+.status { min-height: 1.4em; margin: 10px 0 0; color: #5f6368; font-size: 12px; }
